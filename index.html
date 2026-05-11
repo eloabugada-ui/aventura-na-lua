@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aventura Interativa à Lua</title>
+    <!-- Link para o CSS externo -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main>
+    <!-- Passo 0 -->
+    <div class="passo ativo" id="passo-0">
+        <p>Uma carta antiga revela uma missão secreta à Lua. Pronto para embarcar?</p>
+        <button class="btn-proximo" data-proximo="1">Preparar Nave</button>
+        <button class="btn-proximo" data-proximo="2">Cancelar Viagem</button>
+    </div>
+
+    <!-- Passo 1 -->
+    <div class="passo" id="passo-1">
+        <p>Você prepara a nave: checando combustível, equipamentos e trajetória.</p>
+        <button class="btn-proximo" data-proximo="3">Decolar</button>
+        <button class="btn-proximo" data-proximo="0">Voltar</button>
+    </div>
+
+    <!-- Passo 2 -->
+    <div class="passo" id="passo-2">
+        <p>Você decide cancelar a viagem. Quem sabe em outra oportunidade?</p>
+        <button class="btn-proximo" data-proximo="0">Recomeçar</button>
+    </div>
+
+    <!-- Passo 3 -->
+    <div class="passo" id="passo-3">
+        <p>Decolagem realizada! Você atravessa a atmosfera rumo à Lua.</p>
+        <button class="btn-proximo" data-proximo="4">Aterrissar na Lua</button>
+        <button class="btn-proximo" data-proximo="1">Voltar à Preparação</button>
+    </div>
+
+    <!-- Passo 4 -->
+    <div class="passo" id="passo-4">
+        <p>Pouso lunar concluído! A Lua sob seus pés, a Terra ao longe.</p>
+        <button class="btn-proximo" data-proximo="5">Explorar Crateras</button>
+        <button class="btn-proximo" data-proximo="6">Descansar na Nave</button>
+    </div>
+
+    <!-- Passo 5 -->
+    <div class="passo" id="passo-5">
+        <p>Você explora crateras e encontra rochas lunares fascinantes.</p>
+        <button class="btn-proximo" data-proximo="7">Coletar Amostras</button>
+        <button class="btn-proximo" data-proximo="4">Voltar à Nave</button>
+    </div>
+
+    <!-- Passo 6 -->
+    <div class="passo" id="passo-6">
+        <p>Você descansa na nave e se prepara para futuras explorações.</p>
+        <button class="btn-proximo" data-proximo="5">Explorar Crateras</button>
+        <button class="btn-proximo" data-proximo="8">Voltar à Terra</button>
+    </div>
+
+    <!-- Passo 7 -->
+    <div class="passo" id="passo-7">
+        <p>Você coleta amostras e registra descobertas científicas para a Terra.</p>
+        <button class="btn-proximo" data-proximo="8">Voltar à Terra</button>
+    </div>
+
+    <!-- Passo 8 -->
+    <div class="passo" id="passo-8">
+        <p>A nave retorna à Terra. Missão concluída com sucesso!</p>
+        <button class="btn-proximo" data-proximo="0">Recomeçar Aventura</button>
+    </div>
+
+</main>
+
+<!-- Link para o JavaScript externo -->
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+// Seleciona todos os botões
+const botoes = document.querySelectorAll('.btn-proximo');
+
+botoes.forEach(botao => {
+    botao.addEventListener('click', function() {
+        const passoAtual = document.querySelector('.passo.ativo');
+        const proximoId = 'passo-' + this.getAttribute('data-proximo');
+
+        // Remove ativo do passo atual
+        passoAtual.classList.remove('ativo');
+
+        // Adiciona ativo ao próximo passo
+        const proximoPasso = document.getElementById(proximoId);
+        if(proximoPasso) {
+            proximoPasso.classList.add('ativo');
+        }
+   

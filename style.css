@@ -1,0 +1,69 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    font-family: 'Arial', sans-serif;
+    color: #fff;
+}
+
+main {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.passo {
+    display: none;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    padding: 40px;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+    transition: opacity 0.5s;
+}
+
+.passo.ativo {
+    display: block;
+}
+
+p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 5px #000;
+}
+
+.btn-proximo {
+    padding: 15px 30px;
+    margin: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    background: rgba(0, 123, 255, 0.8);
+    color: #fff;
+    transition: background 0.3s;
+}
+
+.btn-proximo:hover {
+    background: rgba(0, 123, 255, 1);
+}
+
+/* Fundos específicos para cada passo */
+#passo-0 { background-image: url('https://images.unsplash.com/photo-1582550162152-5f3b8f0b01c5?auto=format&fit=crop&w=1350&q=80'); }
+#passo-1 { background-image: url('https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&w=1350&q=80'); }
+#passo-2 { background-image: url('https://images.unsplash.com/photo-1529511343482-8b7ab5ef60da?auto=format&fit=crop&w=1350&q=80'); }
+#passo-3 { background-image: url('https://images.unsplash.com/photo-1530910530427-3d6c7ebd5b6e?auto=format&fit=crop&w=1350&q=80'); }
+#passo-4 { background-image: url('https://images.unsplash.com/photo-1508610048659-a06c18b1b618?auto=format&fit=crop&w=1350&q=80'); }
+#passo-5 { background-image: url('https://images.unsplash.com/photo-1582719478180-5a0481d6251c?auto=format&fit=crop&w=1350&q=80'); }
+#passo-6 { background-image: url('https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=1350&q=80'); }
+#passo-7 { background-image: url('https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?auto=format&fit=crop&w=1350&q=80'); }
+#passo-8 { background-image: url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1350&q=80'); }
